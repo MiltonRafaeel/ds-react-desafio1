@@ -1,0 +1,14 @@
+.ct-header-container {
+    background-color: var(--ct-color-bg-secondary);  
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 92px 20px 92px;
+}
+
+.ct-nav-title h1 {
+    color: var(--ct-color-font-secondary);
+    font-size: 20px;
+}

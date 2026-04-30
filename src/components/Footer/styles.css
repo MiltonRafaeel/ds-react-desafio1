@@ -1,0 +1,32 @@
+.dc-card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--ct-color-font-secondary);
+    justify-content: center;
+    font-size: 16px;
+}
+
+.dc-instagram {
+    margin-top: 34px;
+}
+
+.dc-address {
+    margin-top: 10px;
+    margin-bottom: 34px;
+}
+
+@media (min-width: 576px) {
+    .dc-card-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        padding: 50px 120px; 
+    }
+
+    .dc-instagram,
+    .dc-address {
+        margin: 0;
+    }
+}

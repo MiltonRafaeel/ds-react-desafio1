@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --ct-color-bg-primary: #fff;
+  --ct-color-bg-secondary: #3C9AF0;
+  --ct-color-bg-tertiary: #C8C8C8;
+
+  --ct-color-font-primary: #5E5E5E;
+  --ct-color-font-secondary: #fff;
+  --ct-color-font-tertiary: #3C9AF0;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins';
+}
+
+a, a:hover {
+    text-decoration: none;
+    color: unset;
+}
+
+html, body {
+    background-color: var(--ct-color-bg-primary);
+}
+
+#ct-catalog-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ct-card-title p {
+    color: var(--ct-color-font-primary);
+    margin: 25px 50px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.ct-card-img-desc p {
+    color: var(--ct-color-font-primary);
+    font-size: 16px;
+    font-weight: 700;
+    margin: 10px 60px;
+}
+
+.ct-comments-cards-container p {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--ct-color-font-primary);
+    margin-top: 25px ;
+}
+
+.ct-footer-container {
+    background-color: var(--ct-color-bg-secondary);
+    width: 100%;
+}
+
+.ct-comments-cards-container {
+    width: 100%;
+}
+
+@media (min-width: 576px) {
+    .ct-card-title p {
+        font-size: 32px;
+    }
+}
