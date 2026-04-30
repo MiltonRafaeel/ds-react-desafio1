@@ -1,73 +1,50 @@
-# React + TypeScript + Vite
+# ⚛️ Desafio - Componentes React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido como desafio prático do curso **ReactJS Professional** da [DevSuperior](https://devsuperior.com.br), com foco na criação e organização de **componentes React reutilizáveis**.
 
-Currently, two official plugins are available:
+O layout foi implementado com base no protótipo disponibilizado no Figma, utilizando **React 19**, **TypeScript** e **Vite** como base do projeto.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎯 Objetivo do Desafio
 
-## React Compiler
+Estruturar uma aplicação ReactJS em componentes bem definidos, seguindo boas práticas de organização de código e separação de responsabilidades.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Critérios atendidos
 
-## Expanding the ESLint configuration
+- ✅ Componente de **Cabeçalho** (`Header`)
+- ✅ Componente de **Card de Carro** (`Card`)
+- ✅ Componente de **Card de Comentário** (`CardComment`)
+- ✅ Componente de **Rodapé** (`Footer`)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Tecnologias Utilizadas
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🔗 Links do Projeto
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- 🎨 **Figma:** [Protótipo do Desafio](https://www.figma.com/design/SGgxfyEMVs2gr04URFB75E/Desafio-Componentes-React?node-id=1-75&t=jDUcORVuhFRtohnt-0)
+- 📁 **Repositório:** [ds-react-desafio1](https://github.com/MiltonRafaeel/ds-react-desafio1)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🗂️ Estrutura de Componentes
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+```text
+src/
+├── components/
+│   ├── Header/
+│   │   ├── index.tsx
+│   │   └── styles.css
+│   ├── Card/
+│   │   ├── index.tsx
+│   │   └── styles.css
+│   ├── CardComment/
+│   │   ├── index.tsx
+│   │   └── styles.css
+│   └── Footer/
+│       ├── index.tsx
+│       └── styles.css
+├── App.tsx
+├── App.css
+├── main.tsx
+└── index.css
